@@ -1,4 +1,4 @@
-# FASC
+# FSAC
 
 This repository contains the implementation of our paper
 **"Visual Energy-Guided Subband Fusion for Multi-Frame Atmospheric Turbulence Restoration"**.
@@ -8,7 +8,7 @@ This repository contains the implementation of our paper
 - **VEMFFA/**
   - `VEMFFA.py`: The implementation of the non-learning-based visual energy-guided frame fusion algorithm used in the simulation experiments presented in our paper.
 
-- **FASC/**
+- **FSAC/**
   - The full implementation of the proposed learning-based method will be made publicly available upon publication of the paper.
 
 ## Code Availability
